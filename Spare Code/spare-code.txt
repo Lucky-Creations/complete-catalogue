@@ -1,0 +1,20 @@
+1) In index.json:
+  {
+    "title": "Handcrafted Rakhis",
+    "new": true,
+    "image": "rakhi-main.png",
+    "description": "A thread of LOVE, a bond for LIFE!",
+    "link": "rakhis.html",
+    "class": "rakhis"
+  },
+  - Page to rakhis.
+
+2) In index.json:
+  {
+    "title": "Count on COMBOS!",
+    "image": "combo-main.png",
+    "description": "Handmade by us, Handpicked by YOU!",
+    "link": "combos.html",
+    "class": "combos"
+  },
+  - Page to combos.

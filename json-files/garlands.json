@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Garland Design 1",
+    "rate": "₹275",
+    "image": "1-1.png",
+    "sequence": ["1-2.png"],
+    "category": "floral",
+    "whatsapp": "Hi! I'm interested in the Garland Design 1 from Lucky Creations."
+  },
+  {
+    "name": "Garland Design 2",
+    "rate": "₹350",
+    "image": "2-1.png",
+    "sequence": ["2-2.png"],
+    "category": "floral",
+    "whatsapp": "Hi! I'm interested in the Garland Design 2 from Lucky Creations."
+  },
+  {
+    "name": "Garland Design 3",
+    "rate": "₹350",
+    "image": "3-1.png",
+    "sequence": ["3-2.png"],
+    "category": "floral",
+    "whatsapp": "Hi! I'm interested in the Garland Design 3 from Lucky Creations."
+  },
+  {
+    "name": "Garland Design 4",
+    "rate": "₹300",
+    "image": "4-1.png",
+    "sequence": ["4-2.png"],
+    "category": "floral",
+    "whatsapp": "Hi! I'm interested in the Garland Design 4 from Lucky Creations."
+  }
+]

@@ -1,0 +1,772 @@
+[
+  {
+    "name": "Mud Pie Centerpiece",
+    "colours": [
+      {
+        "name": "Purple", "value": "purple", "image": "purple-mud-pie.png"
+      },
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-mud-pie.png"
+      },
+      {
+        "name": "Red", "value": "red", "image": "red-mud-pie.png"
+      },
+      {
+        "name": "Orange", "value": "orange", "image": "orange-mud-pie.png"
+      }
+    ],
+    "size": "44 cm",
+    "rate": "₹540",
+    "bestseller": true,
+    "image": "purple-mud-pie.png",
+    "category": "dual"  
+  },
+  {
+    "name": "Crown Of Hearts Centerpiece",
+    "colours": [
+      {
+        "name": "Pink", "value": "#ff1493", "image": "pink-crown-of-hearts.png"
+      },
+      {
+        "name": "Red", "value": "red", "image": "red-crown-of-hearts.png"
+      }
+    ],
+    "size": "31 cm",
+    "rate": "₹225",
+    "image": "pink-crown-of-hearts.png",
+    "category": "dual"
+  },
+  {
+    "name": "Multichrome Marvel Centerpiece 1",
+    "size": "47 cm",
+    "rate": "₹400",
+    "bestseller": true,
+    "image": "multichrome-marvel-1.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multichrome Marvel Centerpiece 1 from Lucky Creations."
+  },
+  {
+    "name": "Multichrome Marvel Centerpiece 2",
+    "size": "35 cm",
+    "rate": "₹420",
+    "new": true,
+    "image": "multichrome-marvel-2.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multichrome Marvel Centerpiece 2 from Lucky Creations."
+  },
+  {
+    "name": "Sunflower Centerpiece",
+    "size": "35 cm",
+    "rate": "₹325",
+    "image": "sunflower.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Sunflower Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Earthen Vibes Centerpiece",
+    "size": "38 cm",
+    "rate": "₹350",
+    "new": true,
+    "image": "earthen-vibes.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Earthen Vibes Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Blooming Roses Table Runner",
+    "size": "36 cm",
+    "rate": "₹300",
+    "new": true,
+    "image": "blooming-roses-table-runner.png",
+    "category": ["table", "multi"],
+    "whatsapp": "Hi! I'm interested in the Blooming Roses Table Runner from Lucky Creations."
+  },
+  {
+    "name": "Dual Tone Floral Table Runner",
+    "size": "42 cm",
+    "rate": "₹325",
+    "new": true,
+    "image": "dual-tone-floral-table-runner.png",
+    "category": ["table", "dual"],
+    "whatsapp": "Hi! I'm interested in the Dual Tone Floral Table Runner from Lucky Creations."
+  },
+  {
+    "name": "Multicellular Table Runner",
+    "size": "48cm",
+    "rate": "₹450",
+    "new": true,
+    "image": "multicellular-table-runner.png",
+    "category": ["table", "multi"],
+    "whatsapp": "Hi! I'm interested in the Multicellular Table Runner from Lucky Creations."
+  },
+  {
+    "name": "Crown Of Flowers Centerpiece",
+    "size": "46 cm",
+    "rate": "₹550",
+    "image": "crown-of-flowers.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Crown Of Flowers Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Dual Tone Chakra Centerpiece",
+    "size": "36 cm",
+    "rate": "₹400",
+    "new": true,
+    "image": "dual-tone-chakra.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Dual Tone Chakra Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Jamaican Island Centerpiece",
+    "size": "40 cm",
+    "rate": "₹350",
+    "image": "jamaican-island.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Jamaican Island Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Blue Cheese Centerpiece",
+    "size": "42 cm",
+    "rate": "₹400",
+    "image": "blue-cheese.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Blue Cheese Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Marble Candy Centerpiece",
+    "size": "45 cm",
+    "rate": "₹425",
+    "new": true,
+    "image": "marble-candy.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Marble Candy Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Figure-O-Fish Centerpiece",
+    "colours": [
+      {
+        "name": "Orange", "value": "#ff4001", "image": "orange-figure-o-fish.png"
+      },
+      {
+        "name": "Red", "value": "red", "image": "red-figure-o-fish.png"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-figure-o-fish.png"
+      },
+      {
+        "name": "Purple", "value": "purple", "image": "purple-figure-o-fish.png"
+      }
+    ],
+    "size": "60 cm",
+    "rate": "₹325",
+    "image": "orange-figure-o-fish.png",
+    "category": ["dual", "thematic"]
+  },
+  {
+    "name": "The Third Eye Centerpiece 1",
+    "size": "55 cm",
+    "rate": "₹500",
+    "image": "the-third-eye-1.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the The Third Eye Centerpiece 1 from Lucky Creations."
+  },
+  {
+    "name": "The Third Eye Centerpiece 2",
+    "size": "35 cm",
+    "rate": "₹250",
+    "image": "the-third-eye-2.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the The Third Eye Centerpiece 2 from Lucky Creations."
+  },
+  {
+    "name": "Ocean Sands Centerpiece",
+    "size": "37 cm",
+    "rate": "₹300",
+    "image": "ocean-sands.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Ocean Sands Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Pinecones Centerpiece",
+    "colours": [
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-pinecones.png"
+      },
+      {
+        "name": "Peach", "value": "peach", "image": "peach-pinecones.png"
+      },
+      {
+        "name": "Pink", "value": "pink", "image": "pink-pinecones.png"
+      }
+    ],
+    "size": "35 cm",
+    "rate": "₹300",
+    "new": true,
+    "image": "cyan-pinecones.png",
+    "category": "mono"  
+  },
+  {
+    "name": "Radial Flag Centerpiece",
+    "size": "32 cm",
+    "rate": "₹225",
+    "image": "radial-flag.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Radial Flag Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Lava Centerpiece",
+    "size": "32 cm",
+    "rate": "₹275",
+    "image": "lava.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Lava Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Baby Carrot Centerpiece",
+    "size": "29 cm",
+    "rate": "₹275",
+    "image": "baby-carrot.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Baby Carrot Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Bobble Border Centerpiece",
+    "size": "28 cm",
+    "rate": "₹250",
+    "new": true,
+    "image": "bobble-border.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Bobble Border Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Sprial Dual Burst Centerpiece",
+    "size": "42 cm",
+    "rate": "₹475",
+    "bestseller": true,
+    "image": "sprial-dual-burst.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Sprial Dual Burst Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Garden Centerpiece",
+    "colours": [
+      {
+        "name": "Peach", "value": "#ffd3ac", "image": "peach-garden.png"
+      },
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-garden.png"
+      },
+      {
+        "name": "Purple", "value": "#b666d2", "image": "purple-garden.png"
+      }
+    ],
+    "size": "38 cm",
+    "rate": "₹300",
+    "image": "peach-garden.png",
+    "category": "mono"
+  },
+  {
+    "name": "Multi Hearts Centerpiece 1",
+    "size": "32 cm",
+    "rate": "₹250",
+    "image": "multi-hearts-1.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Multi Hearts Centerpiece 1 from Lucky Creations."
+  },
+  {
+    "name": "Multi Hearts Centerpiece 2",
+    "size": "26 cm",
+    "rate": "₹220",
+    "new": true,
+    "image": "multi-hearts-2.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multi Hearts Centerpiece 2 from Lucky Creations."
+  },
+  {
+    "name": "Two Tone Diamond Centerpiece",
+    "colours": [
+      {
+        "name": "Orange", "value": "#ff4001", "image": "orange-two-tone-diamond.jpeg"
+      },
+      {
+        "name": "Blue", "value": "blue", "image": "blue-two-tone-diamond.jpeg"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-two-tone-diamond.jpeg"
+      }
+    ],
+    "size": "37 cm",
+    "rate": "₹275",
+    "image": "orange-two-tone-diamond.jpeg",
+    "category": "dual"
+  },
+  {
+    "name": "Purple Passion Centerpiece",
+    "size": "43 cm",
+    "rate": "₹375",
+    "bestseller": true,
+    "image": "purple-passion.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Purple Passion Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Crossroads Centerpiece",
+    "size": "32 cm",
+    "rate": "₹275",
+    "image": "crossroads.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Crossroads Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Countryside Centerpiece",
+    "size": "33 cm",
+    "rate": "₹225",
+    "image": "countryside.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Countryside Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Glory Of The Sun Centerpiece",
+    "size": "31 cm",
+    "rate": "₹380",
+    "new": true,
+    "image": "glory-of-the-sun.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Glory Of The Sun Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Eclairs Centerpiece",
+    "size": "32 cm",
+    "rate": "₹275",
+    "image": "eclairs.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Eclairs Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Santa's Boulevard Centerpiece",
+    "size": "45 cm",
+    "rate": "₹475",
+    "image": "santa's-boulevard.png",
+    "category": ["multi", "thematic"],
+    "whatsapp": "Hi! I'm interested in the Santa's Boulevard Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Candy Floss Centerpiece",
+    "size": "29 cm",
+    "rate": "₹250",
+    "image": "candy-floss.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Candy Floss Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Purple Crown Centerpiece",
+    "size": "37 cm",
+    "rate": "₹325",
+    "image": "purple-crown.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Purple Crown Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Sun 'n' Horizon Centerpiece",
+    "size": "34 cm",
+    "rate": "₹300",
+    "image": "sun-n-horizon.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Sun 'n' Horizon Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Tulip Flowers Centerpiece",
+    "size": "37 cm",
+    "rate": "₹275",
+    "image": "tulip-flowers.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Tulip Flowers Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Marigold Forest Centerpiece",
+    "size": "30 cm",
+    "rate": "₹220",
+    "new": true,
+    "image": "marigold-forest.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Marigold Forest Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Merry-Go-Round Centerpiece",
+    "size": "38 cm",
+    "rate": "₹250",
+    "image": "merry-go-round.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Merry-Go-Round Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "The Glowing Sun Centerpiece",
+    "size": "29 cm",
+    "rate": "₹170",
+    "image": "the-glowing-sun.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in The Glowing Sun Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Twilight Centerpiece",
+    "colours": [
+      {
+        "name": "Violet", "value": "#c001ff", "image": "violet-twilight.png"
+      },
+      {
+        "name": "Red", "value": "red", "image": "red-twilight.png"
+      },
+      {
+        "name": "Blue", "value": "blue", "image": "blue-twilight.png"
+      }
+    ],
+    "size": "30 cm",
+    "rate": "₹175",
+    "image": "violet-twilight.png",
+    "category": "dual"
+  },
+  {
+    "name": "Web Octagon Centerpiece",
+    "colours": [
+      {
+        "name": "Green", "value": "green", "image": "green-web-octagon.jpeg"
+      },
+      {
+        "name": "Pink", "value": "#ff1493", "image": "pink-web-octagon.jpeg"
+      },
+      {
+        "name": "Red", "value": "red", "image": "red-web-octagon.jpeg"
+      }
+    ],
+    "size": "42 cm",
+    "rate": "₹340",
+    "image": "green-web-octagon.jpeg",
+    "category": "dual"
+  },
+  {
+    "name": "Skyline Centerpiece",
+    "size": "34 cm",
+    "rate": "₹275",
+    "image": "skyline.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Skyline Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Rangoli Centerpiece",
+    "size": "40 cm",
+    "rate": "₹350",
+    "bestseller": true,
+    "image": "rangoli.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Rangoli Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Snow Cones Snow White Centerpiece",
+    "size": "69 cm",
+    "rate": "₹800",
+    "image": "snow-cones-snow-white.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Snow Cones Snow White Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Eastern Sunrise Centerpiece",
+    "size": "47 cm",
+    "rate": "₹400",
+    "image": "eastern-sunrise.png",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Eastern Sunrise Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Ringed Centerpiece",
+    "colours": [
+      {
+        "name": "Red", "value": "red", "image": "red-ringed.png"
+      },
+      {
+        "name": "Pink", "value": "#ff1493", "image": "pink-ringed.png"
+      },
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-ringed.png"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-ringed.png"
+      }
+    ],
+    "size": "28 cm",
+    "rate": "₹175",
+    "image": "red-ringed.png",
+    "category": "dual"
+  },
+  {
+    "name": "Rose Border Centerpiece",
+    "size": "36 cm",
+    "rate": "₹260",
+    "image": "rose-border.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Rose Border Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Pink Flower Garden Centerpiece",
+    "size": "36 cm",
+    "rate": "₹330",
+    "image": "pink-flower-garden.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Pink Flower Garden Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Four Petals Centerpiece",
+    "size": "28 cm",
+    "rate": "₹200",
+    "image": "four-petals.jpeg",
+    "category": "mono",
+    "whatsapp": "Hi! I'm interested in the Four Petals Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Blooming Flowers Centerpiece",
+    "colours": [
+      {
+        "name": "Red", "value": "red", "image": "red-blooming-flowers.png"
+      },
+      {
+        "name": "Raspberry", "value": "#e30b5d", "image": "raspberry-blooming-flowers.png"
+      },
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-blooming-flowers.png"
+      }
+    ],
+    "size": "50 cm",
+    "rate": "₹440",
+    "image": "red-blooming-flowers.png",
+    "category": "dual"
+  },
+  {
+    "name": "Red & White Puffed Centerpiece",
+    "size": "38 cm",
+    "rate": "₹300",
+    "image": "red-white-puffed.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Red & White Puffed Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Shell Centerpiece",
+    "colours": [
+      {
+        "name": "Pink", "value": "pink", "image": "pink-shell.jpeg"
+      },
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-shell.jpeg"
+      }
+    ],
+    "size": "45 cm",
+    "rate": "₹340",
+    "image": "pink-shell.jpeg",
+    "category": "dual"
+  },
+  {
+    "name": "Multi-Flower Centerpiece",
+    "size": "42 cm",
+    "rate": "₹400",
+    "bestseller": true,
+    "image": "multi-flower.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multi-Flower Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Sunflower Netted Centerpiece",
+    "size": "54 cm",
+    "rate": "₹450",
+    "bestseller": true,
+    "image": "sunflower-netted.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Sunflower Netted Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Puff Border Flower Centerpiece",
+    "size": "36 cm",
+    "rate": "₹280",
+    "image": "puff-border-flower.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Puff Border Flower Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Floral Monochrome Centerpiece",
+    "colours": [
+      {
+        "name": "Cyan", "value": "cyan", "image": "cyan-floral-monochrome.jpeg"
+      },
+      {
+        "name": "Red", "value": "red", "image": "red-floral-monochrome.jpeg"
+      },
+      {
+        "name": "Yellow", "value": "yellow", "image": "yellow-floral-monochrome.jpeg"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-floral-monochrome.jpeg"
+      }
+    ],
+    "size": "34 cm",
+    "rate": "₹250",
+    "image": "cyan-floral-monochrome.jpeg",
+    "category": "mono"
+  },
+  {
+    "name": "Enclosed Picots Centerpiece",
+    "size": "33 cm",
+    "rate": "₹220",
+    "image": "enclosed-picots.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Enclosed Picots Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 1",
+    "size": "31 cm",
+    "rate": "₹230",
+    "image": "multicolour-1.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 1 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 2",
+    "size": "36 cm",
+    "rate": "₹280",
+    "image": "multicolour-2.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 2 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 3",
+    "size": "35 cm",
+    "rate": "₹230",
+    "image": "multicolour-3.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 3 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 4",
+    "size": "38 cm",
+    "rate": "₹270",
+    "image": "multicolour-4.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 4 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 5",
+    "size": "35 cm",
+    "rate": "₹350",
+    "image": "multicolour-5.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 5 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 6",
+    "size": "39 cm",
+    "rate": "₹400",
+    "image": "multicolour-6.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 6 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 7",
+    "size": "28 cm",
+    "rate": "₹225",
+    "image": "multicolour-7.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 7 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Centerpiece 8",
+    "size": "30 cm",
+    "rate": "₹250",
+    "new": true,
+    "image": "multicolour-8.png",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Multicolour Centerpiece 8 from Lucky Creations."
+  },
+  {
+    "name": "Cross Stitch Centerpiece",
+    "colours": [
+      {
+        "name": "Green", "value": "green", "image": "green-cross-stitch.jpeg"
+      },
+      {
+        "name": "Pink", "value": "#ff1493", "image": "pink-cross-stitch.jpeg"
+      }
+    ],
+    "size": "38 cm",
+    "rate": "₹350",
+    "image": "green-cross-stitch.jpeg",
+    "category": "dual"
+  },
+  {
+    "name": "Watermelon Centerpiece",
+    "size": "31 cm",
+    "rate": "₹220",
+    "bestseller": true,
+    "image": "watermelon.jpeg",
+    "category": ["multi", "thematic"],
+    "whatsapp": "Hi! I'm interested in the Watermelon Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Watermelon With Seeds Centerpiece",
+    "size": "33 cm",
+    "rate": "₹260",
+    "image": "watermelon-with-seeds.jpeg",
+    "category": ["multi", "thematic"],
+    "whatsapp": "Hi! I'm interested in the Watermelon With Seeds Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Watermelon Centerpiece 3",
+    "size": "35 cm",
+    "rate": "₹280",
+    "image": "watermelon-3.png",
+    "category": ["multi", "thematic"],
+    "whatsapp": "Hi! I'm interested in the Watermelon Centerpiece 3 from Lucky Creations."
+  },
+  {
+    "name": "Popcorn Flower Centerpiece",
+    "size": "37 cm",
+    "rate": "₹350",
+    "image": "popcorn-flower.jpeg",
+    "category": "multi",
+    "whatsapp": "Hi! I'm interested in the Popcorn Flower Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Fire & Diamonds Centerpiece",
+    "size": "37 cm",
+    "rate": "₹250",
+    "image": "fire-diamonds.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Fire & Diamonds Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Sun & Swirl Centerpiece",
+    "size": "44 cm",
+    "rate": "₹300",
+    "image": "sun-swirl.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Sun & Swirl Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Intricate Spiral Centerpiece",
+    "size": "44 cm",
+    "rate": "₹370",
+    "image": "intricate-spiral.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Intricate Spiral Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "Strawberry & Vanilla Centerpiece",
+    "size": "41 cm",
+    "rate": "₹300",
+    "image": "strawberry-vanilla.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the Strawberry & Vanilla Centerpiece from Lucky Creations."
+  },
+  {
+    "name": "2D Lotus Centerpiece",
+    "size": "35 cm",
+    "rate": "₹230",
+    "image": "2d-lotus.jpeg",
+    "category": "dual",
+    "whatsapp": "Hi! I'm interested in the 2D Lotus Centerpiece from Lucky Creations."
+  }
+]

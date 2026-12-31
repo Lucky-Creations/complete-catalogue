@@ -1,0 +1,246 @@
+[
+  {
+    "name": "Spiral Rakhi",
+    "rate": "₹60",
+    "image": "spiral.png",
+    "category": "twine",
+    "whatsapp": "Hi! I'm interested in the Spiral Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Garden of Pearls Rakhi",
+    "rate": "₹100",
+    "image": "garden-of-pearls.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Garden of Pearls Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Doraemon Rakhi",
+    "rate": "₹130",
+    "bestseller": true,
+    "image": "doraemon.png",
+    "category": "happy",
+    "whatsapp": "Hi! I'm interested in the Doraemon Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Morpankh Rakhi",
+    "rate": "₹70",
+    "image": "morpankh.png",
+    "category": "twine",
+    "whatsapp": "Hi! I'm interested in the Morpankh Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Lion Rakhi",
+    "colours": [
+      {
+        "name": "Orange", "value": "orange", "image": "orange-lion.png"
+      },
+      {
+        "name": "Brown", "value": "brown", "image": "brown-lion.png"
+      }
+    ],
+    "rate": "₹130",
+    "bestseller": true,
+    "image": "orange-lion.png",
+    "category": "happy"
+  },
+  {
+    "name": "Cartoon Rakhi",
+    "colours": [
+      {
+        "name": "Purple", "value": "purple", "image": "purple-cartoon.png"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-cartoon.png"
+      }
+    ],
+    "rate": "₹90",
+    "bestseller": true,
+    "image": "purple-cartoon.png",
+    "category": "happy"
+  },
+  {
+    "name": "Elephant Rakhi",
+    "colours": [
+      {
+        "name": "Yellow", "value": "yellow", "image": "yellow-elephant.png"
+      },
+      {
+        "name": "Orange", "value": "orange", "image": "orange-elephant.png"
+      }
+    ],
+    "rate": "₹60",
+    "image": "yellow-elephant.png",
+    "category": "happy"
+  },
+  {
+    "name": "Smiley Face Rakhi",
+    "rate": "₹110",
+    "bestseller": true,
+    "image": "smiley-face.png",
+    "category": "happy",
+    "whatsapp": "Hi! I'm interested in the Smiley Face Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Bunny Rakhi",
+    "rate": "₹80",
+    "image": "bunny.png",
+    "category": "happy",
+    "whatsapp": "Hi! I'm interested in the Bunny Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Pearl Bracelet Rakhi",
+    "colours": [
+      {
+        "name": "Multicolour", "value": "purple", "image": "multicolour-pearl-bracelet.png"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-pearl-bracelet.png"
+      }
+    ],
+    "rate": "₹55",
+    "image": "multicolour-pearl-bracelet.png",
+    "category": "pearl"
+  },
+  {
+    "name": "Flower Bracelet Rakhi",
+    "colours": [
+      {
+        "name": "Light", "value": "blue", "image": "light-flower-bracelet.png"
+      },
+      {
+        "name": "Dark", "value": "brown", "image": "dark-flower-bracelet.png"
+      }
+    ],
+    "rate": "₹60",
+    "bestseller": true,
+    "image": "light-flower-bracelet.png",
+    "category": "twine"
+  },
+  {
+    "name": "The Big Bloom Rakhi",
+    "rate": "₹120",
+    "bestseller": true,
+    "image": "the-big-bloom.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the The Big Bloom Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Pearl Rakhi 1",
+    "rate": "₹50",
+    "image": "pearl-1.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Pearl Rakhi 1 from Lucky Creations."
+  },
+  {
+    "name": "Pearl Rakhi 2",
+    "rate": "₹60",
+    "image": "pearl-2.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Pearl Rakhi 2 from Lucky Creations."
+  },
+  {
+    "name": "Pearl Rakhi 3",
+    "rate": "₹55",
+    "bestseller": true,
+    "image": "pearl-3.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Pearl Rakhi 3 from Lucky Creations."
+  },
+  {
+    "name": "Pearl Rakhi 4",
+    "rate": "₹55",
+    "image": "pearl-4.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Pearl Rakhi 4 from Lucky Creations."
+  },
+  {
+    "name": "Pearl Rakhi 5",
+    "rate": "₹55",
+    "image": "pearl-5.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Pearl Rakhi 5 from Lucky Creations."
+  },
+  {
+    "name": "Flower & Lush Rakhi",
+    "rate": "₹55",
+    "image": "flower-lush.png",
+    "category": "twine",
+    "whatsapp": "Hi! I'm interested in the Flower & Lush Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Spiral Heart Rakhi",
+    "rate": "₹50",
+    "image": "spiral-heart.png",
+    "category": "twine",
+    "whatsapp": "Hi! I'm interested in the Spiral Heart Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Puff Flower Rakhi",
+    "colours": [
+      {
+        "name": "Red", "value": "red", "image": "red-puff-flower.png"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-puff-flower.png"
+      }
+    ],
+    "rate": "₹60",
+    "image": "red-puff-flower.png",
+    "category": "pearl"
+  },
+  {
+    "name": "Dual Tone Flower Rakhi",
+    "rate": "₹60",
+    "image": "dual-tone-flower.png",
+    "category": "twine",
+    "whatsapp": "Hi! I'm interested in the Dual Tone Flower Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Golden Chakra Rakhi",
+    "colours": [
+      {
+        "name": "Red", "value": "red", "image": "red-golden-chakra.png"
+      },
+      {
+        "name": "Green", "value": "green", "image": "green-golden-chakra.png"
+      },
+      {
+        "name": "Purple", "value": "purple", "image": "purple-golden-chakra.png"
+      },
+      {
+        "name": "Blue", "value": "blue", "image": "blue-golden-chakra.png"
+      }
+    ],
+    "rate": "₹65",
+    "image": "red-golden-chakra.png",
+    "category": "twine"
+  },
+  {
+    "name": "6-Beads Rakhi",
+    "colours": [
+      {
+        "name": "Multicolour", "value": "purple", "image": "multicolour-6-beads.png"
+      },
+      {
+        "name": "Orange", "value": "orange", "image": "orange-6-beads.png"
+      }
+    ],
+    "rate": "₹50",
+    "image": "multicolour-6-beads.png",
+    "category": "pearl"
+  },
+  {
+    "name": "Dewdrops on Flower Rakhi",
+    "rate": "₹70",
+    "image": "dewdrops-on-flower.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Dewdrops on Flower Rakhi from Lucky Creations."
+  },
+  {
+    "name": "Merry-Go-Round Rakhi",
+    "rate": "₹60",
+    "image": "merry-go-round.png",
+    "category": "pearl",
+    "whatsapp": "Hi! I'm interested in the Merry-Go-Round Rakhi from Lucky Creations."
+  }
+]

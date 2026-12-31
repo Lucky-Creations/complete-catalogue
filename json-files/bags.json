@@ -1,0 +1,385 @@
+[
+  {
+    "name": "Autumn 'n' Spring Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "bestseller": true,
+    "image": "autumn-n-spring.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Autumn 'n' Spring Bag from Lucky Creations."
+  },
+  {
+    "name": "The Big Royal Bag",
+    "size": "20 × 13 cm",
+    "rate": "₹250",
+    "new": true,
+    "image": "the-big-royal.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the The Big Royal Bag from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Handbag",
+    "size": "24 × 15 cm",
+    "rate": "₹360",
+    "new": true,
+    "image": "multicolour-handbag.png",
+    "category": "hand",
+    "whatsapp": "Hi! I'm interested in the Multicolour Handbag from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Flower Handbag",
+    "size": "24 × 15 cm",
+    "rate": "₹450",
+    "new": true,
+    "image": "multicolour-flower-handbag.png",
+    "category": "hand",
+    "whatsapp": "Hi! I'm interested in the Multicolour Flower Handbag from Lucky Creations."
+  },
+  {
+    "name": "Heart Motif Handbag",
+    "size": "24 × 15 cm",
+    "rate": "₹450",
+    "new": true,
+    "image": "heart-motif-handbag.png",
+    "category": "hand",
+    "whatsapp": "Hi! I'm interested in the Heart Motif Handbag from Lucky Creations."
+  },
+  {
+    "name": "Zipper Pouch 1",
+    "size": "16 × 10 cm",
+    "rate": "₹170",
+    "new": true,
+    "image": "zipper-pouch-1.png",
+    "category": "pouch",
+    "whatsapp": "Hi! I'm interested in the Zipper Pouch 1 from Lucky Creations."
+  },
+  {
+    "name": "Zipper Pouch 2",
+    "size": "18 × 10 cm",
+    "rate": "₹180",
+    "new": true,
+    "image": "zipper-pouch-2.png",
+    "category": "pouch",
+    "whatsapp": "Hi! I'm interested in the Zipper Pouch 2 from Lucky Creations."
+  },
+  {
+    "name": "Crochet Special Tote Bag",
+    "size": "22 × 34 cm",
+    "rate": "₹600",
+    "new": true,
+    "image": "crochet-special-tote.png",
+    "category": "tote",
+    "whatsapp": "Hi! I'm interested in the Crochet Special Tote Bag from Lucky Creations."
+  },
+  {
+    "name": "Crochet Sided Tote Bag 1",
+    "size": "35 × 35 cm + straps",
+    "rate": "₹520",
+    "new": true,
+    "image": "crochet-sided-tote-1.png",
+    "category": "tote",
+    "whatsapp": "Hi! I'm interested in the Crochet Sided Tote Bag 1 from Lucky Creations."
+  },
+  {
+    "name": "Crochet Sided Tote Bag 2",
+    "size": "35 × 35 cm + straps",
+    "rate": "₹520",
+    "new": true,
+    "image": "crochet-sided-tote-2.png",
+    "category": "tote",
+    "whatsapp": "Hi! I'm interested in the Crochet Sided Tote Bag 2 from Lucky Creations."
+  },
+  {
+    "name": "Basket Weave Bag",
+    "size": "21 × 14 cm",
+    "rate": "₹250",
+    "image": "basket-weave.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Basket Weave Bag from Lucky Creations."
+  },
+  {
+    "name": "Grey Ice Monochrome Bag",
+    "size": "20 × 14 cm",
+    "rate": "₹250",
+    "bestseller": true,
+    "image": "grey-ice-monochrome.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Grey Ice Monochrome Bag from Lucky Creations."
+  },
+  {
+    "name": "Shredded Apple Bag",
+    "size": "20 × 13 cm",
+    "rate": "₹270",
+    "image": "shredded-apple.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Shredded Apple Bag from Lucky Creations."
+  },
+  {
+    "name": "Rainforest Bag",
+    "size": "21 × 13 cm",
+    "rate": "₹250",
+    "image": "rainforest.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Rainforest Bag from Lucky Creations."
+  },
+  {
+    "name": "Marble Mix Bag 1",
+    "size": "18 × 13 cm",
+    "rate": "₹270",
+    "image": "marble-mix-1.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Marble Mix Bag 1 from Lucky Creations."
+  },
+  {
+    "name": "Marble Mix Bag 2",
+    "size": "20 × 14 cm",
+    "rate": "₹270",
+    "image": "marble-mix-2.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Marble Mix Bag 2 from Lucky Creations."
+  },
+  {
+    "name": "Coin Pouch 1",
+    "size": "12 × 12 cm",
+    "rate": "₹150",
+    "new": true,
+    "image": "coin-pouch-1.png",
+    "category": "coin",
+    "whatsapp": "Hi! I'm interested in the Coin Pouch 1 from Lucky Creations."
+  },
+  {
+    "name": "Coin Pouch 2",
+    "size": "11 × 11 cm",
+    "rate": "₹110",
+    "new": true,
+    "image": "coin-pouch-2.png",
+    "category": "coin",
+    "whatsapp": "Hi! I'm interested in the Coin Pouch 2 from Lucky Creations."
+  },
+  {
+    "name": "Coin Pouch 3",
+    "size": "11 × 11 cm",
+    "rate": "₹150",
+    "new": true,
+    "image": "coin-pouch-3.png",
+    "category": "coin",
+    "whatsapp": "Hi! I'm interested in the Coin Pouch 3 from Lucky Creations."
+  },
+  {
+    "name": "Coin Pouch 4",
+    "size": "11 × 8 cm",
+    "rate": "₹120",
+    "new": true,
+    "image": "coin-pouch-4.png",
+    "category": "coin",
+    "whatsapp": "Hi! I'm interested in the Coin Pouch 4 from Lucky Creations."
+  },
+  {
+    "name": "Coin Pouch 5",
+    "size": "9 × 9 cm",
+    "rate": "₹100",
+    "new": true,
+    "image": "coin-pouch-5.png",
+    "category": "coin",
+    "whatsapp": "Hi! I'm interested in the Coin Pouch 5 from Lucky Creations."
+  },
+  {
+    "name": "Coin Pouch 6",
+    "size": "12 × 12 cm",
+    "rate": "₹115",
+    "new": true,
+    "image": "coin-pouch-6.png",
+    "category": "coin",
+    "whatsapp": "Hi! I'm interested in the Coin Pouch 6 from Lucky Creations."
+  },
+  {
+    "name": "Rocky Road Bag",
+    "size": "20 × 14 cm",
+    "rate": "₹300",
+    "new": true,
+    "image": "rocky-road.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Rocky Road Bag from Lucky Creations."
+  },
+  {
+    "name": "Burnt Wood Sienna Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "image": "burnt-wood-sienna.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Burnt Wood Sienna Bag from Lucky Creations."
+  },
+  {
+    "name": "Broadway Bag",
+    "size": "21 × 12 cm",
+    "rate": "₹260",
+    "new": true,
+    "image": "broadway.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Broadway Bag from Lucky Creations."
+  },
+  {
+    "name": "Pink Bubbles Bag",
+    "size": "22 × 12 cm",
+    "rate": "₹250",
+    "image": "pink-bubbles.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Pink Bubbles Bag from Lucky Creations."
+  },
+  {
+    "name": "Rose Pink Grain Design Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "image": "rose-pink-grain-design.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Rose Pink Grain Design Bag from Lucky Creations."
+  },
+  {
+    "name": "The Glowing Sun Bag",
+    "size": "21 × 13 cm",
+    "rate": "₹260",
+    "new": true,
+    "image": "the-glowing-sun.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the The Glowing Sun Bag from Lucky Creations."
+  },
+  {
+    "name": "Neon Green Bag",
+    "size": "20 × 14 cm",
+    "rate": "₹250",
+    "bestseller": true,
+    "image": "neon-green.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Neon Green Bag from Lucky Creations."
+  },
+  {
+    "name": "Parallel Bars Bag",
+    "size": "20 × 13 cm",
+    "rate": "₹250",
+    "image": "parallel-bars.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Parallel Bars Bag from Lucky Creations."
+  },
+  {
+    "name": "Dual Tone Clusters Bag",
+    "size": "22 × 12 cm",
+    "rate": "₹250",
+    "image": "dual-tone-clusters.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Dual Tone Clusters Bag from Lucky Creations."
+  },
+  {
+    "name": "Cross Stitch Clusters Bag",
+    "size": "21 × 14 cm",
+    "rate": "₹250",
+    "image": "cross-stitch.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Cross Stitch Clusters Bag from Lucky Creations."
+  },
+  {
+    "name": "Golden Mango Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "image": "golden-mango.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Golden Mango Bag from Lucky Creations."
+  },
+  {
+    "name": "Ravishing Red Coral Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "image": "ravishing-red-coral.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Ravishing Red Coral Bag from Lucky Creations."
+  },
+  {
+    "name": "Molten Lava Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "image": "molten-lava.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Molten Lava Bag from Lucky Creations."
+  },
+  {
+    "name": "Rose Pink Puff Design Bag",
+    "size": "18 × 12 cm",
+    "rate": "₹230",
+    "image": "rose-pink-puff-design.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Rose Pink Puff Design Bag from Lucky Creations."
+  },
+  {
+    "name": "Rainbow Multicolour Bag",
+    "size": "18 × 9.5 cm",
+    "rate": "₹130",
+    "bestseller": true,
+    "image": "rainbow-multicolour.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Rainbow Multicolour Bag from Lucky Creations."
+  },
+  {
+    "name": "Sand Dune Bag",
+    "size": "18 × 9.5 cm",
+    "rate": "₹230",
+    "image": "sand-dune.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Sand Dune Bag from Lucky Creations."
+  },
+  {
+    "name": "Rising Sun Bag",
+    "size": "18 × 9.5 cm",
+    "rate": "₹250",
+    "image": "rising-sun.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Rising Sun Bag from Lucky Creations."
+  },
+  {
+    "name": "Grassland Bag",
+    "size": "18 × 9.5 cm",
+    "rate": "₹250",
+    "image": "grassland.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Grassland Bag from Lucky Creations."
+  },
+  {
+    "name": "Wood Embrace Mini Bag",
+    "size": "16 × 16 cm",
+    "rate": "₹210",
+    "image": "wood-embrace.png",
+    "category": "mini",
+    "whatsapp": "Hi! I'm interested in the Wood Embrace Mini Bag from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Pouch 1",
+    "size": "18 × 9 cm",
+    "rate": "₹130",
+    "image": "multicolour-pouch-1.png",
+    "category": "pouch",
+    "whatsapp": "Hi! I'm interested in the Multicolour Pouch 1 from Lucky Creations."
+  },
+  {
+    "name": "Multicolour Pouch 2",
+    "size": "21 × 12 cm",
+    "rate": "₹220",
+    "new": true,
+    "image": "multicolour-pouch-2.png",
+    "category": "pouch",
+    "whatsapp": "Hi! I'm interested in the Multicolour Pouch 2 from Lucky Creations."
+  },
+  {
+    "name": "Flower Center Pouch",
+    "size": "19 × 21 cm",
+    "rate": "₹400",
+    "image": "flower-center-pouch.png",
+    "category": "pouch",
+    "whatsapp": "Hi! I'm interested in the Flower Center Mini Bag from Lucky Creations."
+  },
+  {
+    "name": "Purple Shells Pouch",
+    "size": "20 × 26 cm",
+    "rate": "₹300",
+    "image": "purple-shells-pouch.png",
+    "category": "pouch",
+    "whatsapp": "Hi! I'm interested in the Purple Shells Pouch from Lucky Creations."
+  }
+]
