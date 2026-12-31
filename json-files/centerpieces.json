@@ -192,10 +192,10 @@
         "name": "Cyan", "value": "cyan", "image": "cyan-pinecones.png"
       },
       {
-        "name": "Peach", "value": "peach", "image": "peach-pinecones.png"
+        "name": "Peach", "value": "#FFCBA4", "image": "peach-pinecones.png"
       },
       {
-        "name": "Pink", "value": "pink", "image": "pink-pinecones.png"
+        "name": "Pink", "value": "#FF69B4", "image": "pink-pinecones.png"
       }
     ],
     "size": "35 cm",
